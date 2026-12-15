@@ -13,7 +13,15 @@ SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [compat]
+Aqua = "0.8"
+InteractiveUtils = "1"
+JET = "0.9, 0.10, 0.11, 0.12, 0.13"
+LinearAlgebra = "1"
 OrderedCollections = "1.5"
+Random = "1"
+SharedArrays = "1"
+SparseArrays = "1"
+Test = "1"
 julia = "1"
 
 [extras]
